@@ -1,0 +1,12 @@
+{
+  "name": "pricing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node ../compile.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "core": "*"
+  }
+}
